@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: cornflowerblue;
+  overflow: hidden;
+}
+
+button {
+  font-size: 5em;
+  margin-left: 33%;
+  margin-top: 5em;
+  white-space: nowrap;
+}
+
+canvas {
+  border: 5px solid pink;
+}
